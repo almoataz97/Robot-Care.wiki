@@ -1,0 +1,12 @@
+Welcome to the Robot-Care Team!
+*Team members*
+# Almoataz
+# Jorge
+# Ata
+*Project core idea*
+Today’s ship building industry is becoming more sophisticated and automated, so robotic arms have appeared in shipyards just besides labour and engineers. From this point, our idea about workers safety around robots has been introduced. Basically, the idea behind our project is to develop some defined area around the robots that workers are prevented to get in. Furthermore, when workers get in this area by mistake, an alarm will turn on and the robot will shut down. Additionally, we considered robot maintenance point of view, so we can control the system to stop it from only one side to enable technicians to approach to it.
+*Required Sensors*
+# LEDs (Qty: 5)
+# Buttons (Qty: 4)
+# Buzzer (Qty: 1)
+# 
