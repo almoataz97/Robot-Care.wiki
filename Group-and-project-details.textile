@@ -9,5 +9,6 @@ Today’s ship building industry is becoming more sophisticated and automated, s
 1 LEDs (Qty: 5)
 2 Buttons (Qty: 4)
 3 Buzzer (Qty: 1)
-4 
+4 PIR sensor (Qty: 3)
+5 Ultrasonic sensor (Qty: 1)
  
